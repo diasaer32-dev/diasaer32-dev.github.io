@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tp2</title>
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+</head>
+<body class="bg-2">
+    <div class="site m-10 ">
+    <!-- ENTÊTE  -->
+     <div class="tp2 mx-5 w-100">
+     <nav class="navbar px-9  pt-5 mt-5 rounded-top" style="background-color: #092b63;">
+  <div class="container-fluid ">
+    <span class="navbar-text fw-bold fg-white">
+     <h6>ATELIERS DE DEVELOPPEMENT WEB . UNCHK</h6>
+     <h1>Inscription à un atelier</h1>
+     <p>Choisissez votre atelier et votre mode de participation</p>
+    </span>
+  </div>
+</nav>
+<!-- CORPS DU SITE -->
+ <div class="renseigner bg-white  pt-5 px-10  pb-5 rounded-bottom">
+    <p class="">Les champs marqués d'un * sont obligatoires.</p>
+   <div class="nomComplet d-flex">
+    <div class="mb-3 w-50">
+  <label for="formGroupExampleInput" class="form-label">Prénom*</label>
+  <input type="text" class="form-control" id="formGroupExampleInput" placeholder="Ex.Saer">
+</div>
+<div class="mb-3 w-50 mx-5">
+  <label for="formGroupExampleInput2" class="form-label">Nom*</label>
+  <input type="text" class="form-control" id="formGroupExampleInput2" placeholder="Ex.Dia">
+</div>
+</div>
+<div class="form-field pt-4">
+  <label for="fieldText" class="form-label">Addresse e-mail*</label>
+  <input type="email" class="form-control" id="fieldText" placeholder="Ex.etudiant@example.com">
+  
+</div>
+<div class="form-field pt-4">
+  <label for="fieldSelect" class="form-label">Atelier*</label>
+  <select class="form-control" id="fieldSelect">
+    <option selected>Choisissez un atelier</option>
+    <option value="1">Développeur Front-end</option>
+    <option value="2">Développeur Back-end</option>
+    <option value="3">Développeur Full stack</option>
+  </select>
+</div>
+<div class="participation pt-4">
+
+<label for="fieldText" class="form-label">Mode de participation*</label>
+<div class="choix"style="display: flex;">
+<div class="form-field d-flex ">
+<input class="radio" name="radios" type="radio" id="radioLabel" />
+ <label for="radioLabel">Présentiel</label>
+
+</div>
+<div class="form-field mx-5 ">
+  <input class="radio" name="radios" type="radio" id="radioLabel2" />
+  <label for="radioLabel2">À distance</label>
+</div>
+</div>
+</div>
+<div class="pt-5">
+  <label for="sizesTextareaSmall" class="form-label">Vos attentes <span class="fw-lighter fg-5">(facultatifs)</span></label>
+  <textarea class="form-control form-control-sm" id="sizesTextareaSmall" placeholder="Que souhaitez-vous apprendre pendant cet atelier?" aria-label="Small textarea example"></textarea>
+</div>
+<div class="form-field pt-5">
+  <input type="checkbox" id="checkLabel" class="check" />
+  <label for="checkLabel">J'accepte le règlement de l'atelier.*</label>
+</div>
+<hr>
+<nav class="navbar bg-0 fg-2">
+  <form class="container-fluid justify-content-start">
+    <button class="btn-outline bg-primary fg-white me-2" type="button">S'inscrire</button>
+    <button class="btn-outline theme-secondary btn-sm" type="button">Réinitialiser</button>
+  </form>
+</nav>
+</div>
+
+ </div>
+</div>
+</div>
+</body>
+</html>
